@@ -65,10 +65,16 @@
   }
   function card(p) {
     return '<div class="col-md-6 col-lg-4"><a class="listing" href="property.html?id=' + p.id + '">' +
-      '<div class="ph-wrap"><div class="ph"><img src="' + esc(imageUrl(p.images[0])) + '" alt="' + esc(imageAlt(p, 0)) + '" loading="lazy"></div><span class="tag">For sale</span></div>' +
+      '<div class="ph-wrap"><div class="ph"><img src="' + esc(imageUrl(p.images[0])) + '" alt="' + esc(imageAlt(p, 0)) + '" loading="lazy"></div><span class="tag">' + esc(p.status || "For sale") + '</span></div>' +
       "<h3>" + esc(p.name) + '</h3><div class="loc">' + esc(p.short) + "</div>" +
       '<div class="row-meta"><span class="pr">' + esc(p.price) + '</span><span class="sm">' + esc(meta(p)) + "</span></div></a></div>";
   }
+
+  var newProjectsGrid = $("newProjectsGrid");
+  if (newProjectsGrid && typeof PROPERTIES !== "undefined") {
+    newProjectsGrid.innerHTML = PROPERTIES.filter(function (p) { return p.featured; }).map(card).join("");
+  }
+
   function budgetOk(lakh, label) {
     if (!label) return true;
     if (lakh === null) return false;
@@ -172,6 +178,10 @@
           '<a class="btn btn-blue" href="' + esc(doc.url) + '" download>Download</a></div></article>';
       }).join("");
       var documentNote = p.documentNote ? '<p class="small text-muted mt-3 mb-0">' + esc(p.documentNote) + "</p>" : "";
+      var documentRequests = p.documentRequest
+        ? '<div class="document-actions mt-3"><a class="btn btn-outline-blue" href="https://wa.me/' + PHONE + '?text=' + encodeURIComponent("Hi, I am interested in " + p.name + ". Please share the latest brochure.") + '" target="_blank" rel="noopener noreferrer">Request brochure</a>' +
+          '<a class="btn btn-blue" href="https://wa.me/' + PHONE + '?text=' + encodeURIComponent("Hi, I am interested in " + p.name + ". Please share the latest payment plan.") + '" target="_blank" rel="noopener noreferrer">Request payment plan</a></div>'
+        : "";
 
       app.innerHTML =
         '<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="properties.html">Properties</a> / ' + esc(p.name) + "</nav>" +
@@ -179,7 +189,7 @@
           '<section class="property-gallery" aria-labelledby="galleryTitle"><div class="kicker">Gallery</div><h2 class="h3 mb-2" id="galleryTitle">' + esc(p.name) + " images</h2>" +
           (p.galleryNote ? '<p class="gallery-note">' + esc(p.galleryNote) + "</p>" : "") +
           '<div class="gal-stage" id="stage"></div><div class="gal-thumbs" id="thumbs"></div></section>' +
-          '<div class="mt-5"><div class="kicker">For sale · ' + esc(p.type) + "</div>" +
+          '<div class="mt-5"><div class="kicker">' + esc(p.status || "For sale") + " · " + esc(p.type) + "</div>" +
           '<h1 class="detail-title">' + esc(p.name) + "</h1>" +
           '<p class="mt-2"><i class="bi bi-geo-alt text-primary me-1"></i>' + esc(p.address) + "</p>" +
           '<div class="specs">' + specs + "</div>" +
@@ -197,7 +207,7 @@
             '<button class="btn btn-blue w-100" type="submit"><i class="bi bi-whatsapp me-2"></i>Send on WhatsApp</button>' +
           "</form>" +
           '<a class="btn btn-outline-blue w-100 mt-2" href="' + TEL + '"><i class="bi bi-telephone me-2"></i>Call +91 79059 21080</a>' +
-          (documents ? '<div class="property-documents mt-4"><h2 class="h4 mb-3">Brochure &amp; project documents</h2>' + documents + documentNote + '</div>' : "") +
+          (documents || p.documentRequest ? '<div class="property-documents mt-4"><h2 class="h4 mb-3">Brochure &amp; project documents</h2>' + documents + documentRequests + documentNote + '</div>' : "") +
         "</aside></div></div>" +
         '<div class="mt-6 pt-5"><div class="kicker">More to explore</div><h2 class="mb-4">Other properties</h2><div class="row g-5">' + others + "</div></div>";
 

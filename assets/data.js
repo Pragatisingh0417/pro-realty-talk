@@ -4,6 +4,78 @@ var IMG_BASE = "https://prorealtytalk.com/media/properties/images/";
 
 var PROPERTIES = [
   {
+    id: 17, name: "Rohit Avenue", type: "Apartment",
+    status: "Coming soon", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Gomti Nagar Extension, Lucknow", address: "Gomti Nagar Extension, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/rohit-avenue.png"],
+    imageAlts: ["Rohit Avenue premium residences project artwork"],
+    description: "Rohit Avenue is an upcoming premium residential project in Gomti Nagar Extension, Lucknow. The supplied launch update lists 1,918 sq. ft. 3 BHK residences in a G+31 tower, 2,392 sq. ft. 3 BHK residences with a servant room and powder room in a G+34 tower, and 2,427 sq. ft. residences with the same configuration in a G+35 tower. The update also describes river views, three-side-open homes, an infinity pool, banquet lawn, gym, yoga spaces, café and restaurant, indoor games and a kids’ play area. Modular kitchens, wardrobes and air conditioning are listed as specifications. Confirm current details and availability with the developer.",
+    projectFacts: [
+      { label: "Project status", value: "Coming soon" },
+      { label: "Location", value: "Gomti Nagar Extension, Lucknow" },
+      { label: "3 BHK", value: "1,918 sq. ft. · G+31" },
+      { label: "3 BHK + servant + powder", value: "2,392 sq. ft. · G+34" },
+      { label: "3 BHK + servant + powder", value: "2,427 sq. ft. · G+35" },
+      { label: "Lifestyle", value: "River views, infinity pool, gym, yoga, café, games and kids’ play area" },
+      { label: "Specifications", value: "Modular kitchen, modular wardrobes and air conditioning" }
+    ],
+    documentRequest: true,
+    documentNote: "Ask our team for the latest verified brochure and payment plan."
+  },
+  {
+    id: 16, name: "ELARA", type: "Apartment",
+    status: "Coming soon", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Location to be confirmed", address: "Location to be confirmed",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/elara.png"],
+    imageAlts: ["ELARA project artwork with the tagline Stand Apart"],
+    description: "The supplied artwork identifies this project as ELARA and uses the tagline “Stand Apart.” Location, configurations, pricing, amenities, developer and availability were not included in the supplied materials. Contact our team for confirmed project information.",
+    projectFacts: [
+      { label: "Project", value: "ELARA" },
+      { label: "Status", value: "Coming soon" },
+      { label: "Location and configurations", value: "To be confirmed" }
+    ],
+    documentRequest: true,
+    documentNote: "Ask our team for the latest verified brochure and payment plan."
+  },
+  {
+    id: 15, name: "Purvanchal Royal Atlantis", type: "Apartment",
+    status: "Coming soon", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Location to be confirmed", address: "Location to be confirmed",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/purvanchal-royal-atlantis.svg"],
+    imageAlts: ["Purvanchal Royal Atlantis project title artwork"],
+    description: "The supplied brochure cover identifies Purvanchal Royal Atlantis by Purvanchal Projects. Location, configurations, pricing, amenities and availability were not included in the supplied materials. Contact our team for confirmed project information.",
+    projectFacts: [
+      { label: "Developer shown on brochure", value: "Purvanchal Projects" },
+      { label: "Status", value: "Coming soon" },
+      { label: "Location and configurations", value: "To be confirmed" }
+    ],
+    documentRequest: true,
+    documentNote: "Ask our team for the latest verified brochure and payment plan."
+  },
+  {
+    id: 14, name: "The Royal Retreat", type: "Apartment",
+    status: "Coming soon", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Location to be confirmed", address: "Location to be confirmed",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/royal-retreat.svg"],
+    imageAlts: ["The Royal Retreat project title artwork"],
+    description: "The supplied attachment identifies a project brochure titled The Royal Retreat. Location, configurations, pricing, amenities, developer and availability were not included in the supplied materials. Contact our team for confirmed project information.",
+    projectFacts: [
+      { label: "Project", value: "The Royal Retreat" },
+      { label: "Status", value: "Coming soon" },
+      { label: "Location and configurations", value: "To be confirmed" }
+    ],
+    documentRequest: true,
+    documentNote: "Ask our team for the latest verified brochure and payment plan."
+  },
+  {
     id: 13, name: "Akasa Elite", type: "Plot",
     price: "₹4,500 / sq.ft", lakh: null,
     short: "Jaitikhera, Lucknow", address: "Jaitikhera, Lucknow",
