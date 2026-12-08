@@ -75,6 +75,39 @@
     newProjectsGrid.innerHTML = PROPERTIES.filter(function (p) { return p.featured; }).map(card).join("");
   }
 
+  document.querySelectorAll(".project-video").forEach(function (card) {
+    var video = card.querySelector("video");
+    var playButton = card.querySelector(".project-video-play");
+    var status = card.querySelector(".project-video-status");
+    if (!video || !playButton || !status) return;
+
+    playButton.addEventListener("click", function () {
+      status.textContent = "";
+      video.controls = true;
+      playButton.hidden = true;
+      card.classList.add("is-playing");
+      var playback = video.play();
+      if (playback && typeof playback.catch === "function") {
+        playback.catch(function (error) {
+          video.controls = false;
+          playButton.hidden = false;
+          card.classList.remove("is-playing");
+          status.textContent = "This video could not start. Please try again.";
+          if (error.name !== "NotAllowedError" && error.name !== "AbortError") {
+            console.error("Project video playback failed:", error);
+          }
+        });
+      }
+    });
+
+    video.addEventListener("ended", function () {
+      video.controls = false;
+      video.currentTime = 0;
+      playButton.hidden = false;
+      card.classList.remove("is-playing");
+    });
+  });
+
   function budgetOk(lakh, label) {
     if (!label) return true;
     if (lakh === null) return false;

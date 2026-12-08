@@ -4,6 +4,175 @@ var IMG_BASE = "https://prorealtytalk.com/media/properties/images/";
 
 var PROPERTIES = [
   {
+    id: 25, name: "Eldeco Trinity", type: "Apartment",
+    status: "Price lists supplied", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Gomti Nagar Extension, Lucknow", address: "Gomti Nagar Extension, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/eldeco-trinity.jpg"],
+    imageAlts: ["Eldeco Trinity tower illustration from the client-shared brochure"],
+    galleryNote: "Illustrative artwork from the client-shared brochure.",
+    description: "Eldeco Trinity is a residential project in Gomti Nagar Extension, Lucknow. The brochure lists 3 and 4 BHK residences, including plans with servant rooms and select study layouts. The supplied Faith, Harmony and Wisdom price lists are dated 12 October 2026; confirm current prices, charges and availability before booking.",
+    projectFacts: [
+      { label: "Developer shown in brochure", value: "Eldeco Inception Buildtech Private Limited" },
+      { label: "Location", value: "Gomti Nagar Extension, Lucknow" },
+      { label: "RERA number shown in brochure", value: "UPRERAPRJ787868" },
+      { label: "Project land area", value: "12,541.4 sq. m. (approximately 3.09 acres), as stated in the brochure" },
+      { label: "Configurations", value: "3 and 4 BHK; select plans include a servant room and study" },
+      { label: "Area range in supplied price lists", value: "2,245–3,461 sq. ft. total area, depending on plan" },
+      { label: "Price-list date", value: "12 October 2026" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Eldeco Trinity brochure",
+        url: "assets/documents/Eldeco_Trinity_Brochure.pdf"
+      },
+      {
+        label: "Faith price list",
+        title: "Eldeco Trinity · Faith · 12 October 2026",
+        url: "assets/documents/Eldeco_Trinity_Faith_Price_List_October_2026.pdf"
+      },
+      {
+        label: "Harmony price list",
+        title: "Eldeco Trinity · Harmony · 12 October 2026",
+        url: "assets/documents/Eldeco_Trinity_Harmony_Price_List_October_2026.pdf"
+      },
+      {
+        label: "Wisdom price list",
+        title: "Eldeco Trinity · Wisdom · 12 October 2026",
+        url: "assets/documents/Eldeco_Trinity_Wisdom_Price_List_October_2026.pdf"
+      }
+    ],
+    documentNote: "Prices and availability can change. Verify current terms and approvals with the developer before booking."
+  },
+  {
+    id: 24, name: "Eldeco Solano Gardens", type: "Bungalow",
+    status: "Price lists supplied", featured: true,
+    price: "Price on request", lakh: null,
+    short: "New Jail Road, Lucknow", address: "New Jail Road, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: [
+      "assets/images/new-projects/eldeco-solano-gardens.jpg",
+      "assets/images/new-projects/solano-gardens-layout.jpg",
+      "assets/images/new-projects/solano-gardens-specifications.jpg"
+    ],
+    imageAlts: [
+      "Eldeco Solano Gardens brochure cover",
+      "Client-shared Eldeco Solano Gardens layout image",
+      "Client-shared Eldeco Solano Gardens specifications and site-plan image"
+    ],
+    galleryNote: "Brochure artwork and client-shared plan/specification images are illustrative; confirm current plans with the developer.",
+    description: "Eldeco Solano Gardens is a villa and duplex-home development on New Jail Road, Lucknow. The supplied brochure lists RERA registration UPRERAPRJ416310/01/2026 and a launch date of 6 January 2026. Client materials include floor plans and block-wise C and E price lists dated 22 June 2026; confirm current prices and availability.",
+    projectFacts: [
+      { label: "Location", value: "New Jail Road, Lucknow" },
+      { label: "Development", value: "Villas and duplex homes" },
+      { label: "RERA number shown in brochure", value: "UPRERAPRJ416310/01/2026" },
+      { label: "Launch date shown in brochure", value: "6 January 2026" },
+      { label: "Price-list date", value: "22 June 2026 · C and E blocks" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Eldeco Solano Gardens brochure",
+        url: "assets/documents/Eldeco_Solano_Gardens_Brochure.pdf"
+      },
+      {
+        label: "Floor plans",
+        title: "Eldeco Solano Gardens floor plans · Set 1",
+        url: "assets/documents/Eldeco_Solano_Gardens_Floor_Plans_1.pdf"
+      },
+      {
+        label: "Floor plans",
+        title: "Eldeco Solano Gardens floor plans · Set 2",
+        url: "assets/documents/Eldeco_Solano_Gardens_Floor_Plans_2.pdf"
+      },
+      {
+        label: "C Block price list",
+        title: "Eldeco Solano Gardens · C Block · 22 June 2026",
+        url: "assets/documents/Eldeco_Solano_Gardens_C_Block_Price_List_June_2026.pdf"
+      },
+      {
+        label: "E Block price list",
+        title: "Eldeco Solano Gardens · E Block · 22 June 2026",
+        url: "assets/documents/Eldeco_Solano_Gardens_E_Block_Price_List_June_2026.pdf"
+      }
+    ],
+    documentNote: "The supplied price lists are dated June 2026. Verify current prices, taxes and availability before booking."
+  },
+  {
+    id: 23, name: "Aspire by Esquare Homes", type: "Apartment",
+    status: "Details on request", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Gomti Nagar Extension, Lucknow", address: "Aspire, Bharawara STP Road, Gomti Nagar Extension, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/aspire-esquare-homes.jpg"],
+    imageAlts: ["Aspire by Esquare Homes residential building illustration"],
+    galleryNote: "Illustrative project image from the client-shared brochure.",
+    description: "Aspire by Esquare Homes is a gated residential apartment project on Bharawara STP Road in Gomti Nagar Extension, Lucknow. The brochure lists 3 BHK apartments in 2- and 3-toilet layouts, with super areas from 1,192 to 1,465 sq. ft. It also describes a clubhouse, gym, kids’ play area, superstore, green space, three-tier security and 24-hour power backup.",
+    projectFacts: [
+      { label: "Developer shown in brochure", value: "Esquare Homes" },
+      { label: "Location", value: "Bharawara STP Road, Gomti Nagar Extension, Lucknow" },
+      { label: "RERA number shown in brochure", value: "UPRERAPRJ450329" },
+      { label: "Configurations", value: "3 BHK, 2T and 3T layouts" },
+      { label: "Super area", value: "1,192–1,465 sq. ft., depending on layout" },
+      { label: "Amenities listed", value: "Clubhouse, gym, kids’ play area, superstore, green space, three-tier security and 24-hour power backup" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Aspire by Esquare Homes",
+        url: "assets/documents/Aspire_by_Esquare_Homes_Brochure.pdf"
+      }
+    ],
+    documentNote: "The brochure states that plans and specifications may be amended. Verify current details and availability with the developer."
+  },
+  {
+    id: 22, name: "Aashrayam Phase 2", type: "Township",
+    status: "Price list expired", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Bell, near Mohanlal Ganj, Lucknow", address: "Bell, near Mohanlal Ganj, Gosainganj, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: [
+      "assets/images/new-projects/ashrayam-phase-2.jpg",
+      "assets/images/new-projects/ashrayam-phase-2-layout.jpg",
+      "assets/images/new-projects/ashrayam-phase-2-technical-plan.jpg"
+    ],
+    imageAlts: [
+      "Aashrayam Phase 2 brochure cover",
+      "Client-shared Aashrayam Phase 2 colour layout map",
+      "Client-shared Aashrayam Phase 2 technical layout plan"
+    ],
+    galleryNote: "Brochure artwork and client-shared layout images; plans are subject to change.",
+    description: "Aashrayam Phase 2 by Agrasheel Infra is presented in the supplied brochure as a vacation-themed township. Its layout drawing lists 202 residential plots. The supplied price plan lists a basic sale price of ₹6,400 per sq. ft. and 37 plots open for sale, but its stated validity ended on 30 November 2026; contact us for current pricing and availability.",
+    projectFacts: [
+      { label: "Developer shown in brochure", value: "Agrasheel Infratech Private Limited" },
+      { label: "Development", value: "Phase 2 plotted township" },
+      { label: "Location", value: "Bell, near Mohanlal Ganj, Gosainganj, Lucknow" },
+      { label: "RERA number shown in price plan", value: "UPRERAPRJ538120/07/2026" },
+      { label: "Plots shown on layout", value: "202 residential plots" },
+      { label: "Supplied price-plan rate", value: "₹6,400 per sq. ft.; list validity ended 30 November 2026" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Aashrayam Phase 2",
+        url: "assets/documents/Aashrayam_Phase_2_Brochure.pdf"
+      },
+      {
+        label: "Payment plan",
+        title: "Aashrayam Phase 2 rates and payment plan",
+        url: "assets/documents/Aashrayam_Phase_2_Payment_Plan.pdf"
+      },
+      {
+        label: "Layout map",
+        title: "Aashrayam both-phases layout map",
+        url: "assets/documents/Aashrayam_Both_Phases_Layout.pdf"
+      }
+    ],
+    documentNote: "The supplied rate and inventory are from a price plan valid through 30 November 2026. Confirm current pricing and availability before booking."
+  },
+  {
     id: 17, name: "Rohit Avenue", type: "Apartment",
     status: "Coming soon", featured: true,
     price: "Price on request", lakh: null,
@@ -23,6 +192,117 @@ var PROPERTIES = [
     ],
     documentRequest: true,
     documentNote: "Ask our team for the latest verified brochure and payment plan."
+  },
+  {
+    id: 21, name: "Sanfran Estate Anandam", type: "Bungalow",
+    status: "Details on request", featured: true,
+    price: "Price on request", lakh: null,
+    short: "Location to be confirmed", address: "Location to be confirmed",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/sanfran-anandam.jpg"],
+    imageAlts: ["Sanfran Estate Anandam brochure cover"],
+    description: "The client-shared brochure presents Anandam as a “Bungalow by the Nature” project by Sanfran Group. The supplied material does not confirm the project location, available configurations, pricing or availability. Contact our team for current details.",
+    projectFacts: [
+      { label: "Developer shown in brochure", value: "Sanfran Group" },
+      { label: "Project", value: "Anandam · Bungalow by the Nature" },
+      { label: "RERA number shown in brochure", value: "UPRERAPRJ580591" },
+      { label: "Location, pricing and availability", value: "Confirm with the developer" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Sanfran Estate Anandam brochure",
+        url: "assets/documents/Sanfran_Estate_Anandam_Brochure.pdf"
+      }
+    ],
+    documentNote: "Project details and availability should be confirmed with the developer before booking."
+  },
+  {
+    id: 20, name: "Pintail Park City", type: "Township",
+    status: "Project", featured: true,
+    price: "Plots and villas", lakh: null,
+    short: "Sultanpur Road, Lucknow", address: "Sultanpur Road, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/pintail-park-city.jpg"],
+    imageAlts: ["Aerial artist's impression of Pintail Park City township"],
+    galleryNote: "Illustrative project imagery from the client-shared brochure.",
+    description: "Pintail Park City is described in the client-shared brochure as an approximately 200-acre integrated township on Sultanpur Road, Lucknow, with plots, villas and other planned uses. The brochure lists RERA registration UPRERAPRJ15457. Confirm current plans, approvals, availability and pricing with the developer.",
+    projectFacts: [
+      { label: "Developer shown in brochure", value: "Pintail Infracon LLP" },
+      { label: "Development", value: "Integrated township" },
+      { label: "Project area", value: "Approximately 200 acres, as described in the brochure" },
+      { label: "RERA number shown in brochure", value: "UPRERAPRJ15457" },
+      { label: "Location", value: "Sultanpur Road, Lucknow" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "Pintail Park City brochure",
+        url: "assets/documents/Pintail_Park_City_Brochure.pdf"
+      },
+      {
+        label: "Layout plan",
+        title: "Pintail Park City layout",
+        url: "assets/documents/Pintail_Park_City_Layout.pdf"
+      }
+    ],
+    documentNote: "Images and plans are indicative; confirm current approvals and details with the developer."
+  },
+  {
+    id: 19, name: "BBD Green City · Lotus Court", type: "Apartment",
+    status: "Price list supplied", featured: true,
+    price: "From ₹61.38 Lakh*", lakh: 61.38,
+    short: "New Gomti Nagar, Lucknow", address: "BBD Green City, New Gomti Nagar, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/bbd-lotus-court.jpg"],
+    imageAlts: ["BBD Green City Lotus Court 2 and 3 BHK price list"],
+    description: "Lotus Court at BBD Green City is listed in the supplied price sheet as offering 2 and 3 BHK apartments. The sheet lists saleable areas of 990 and 1,200 sq. ft. and basic sale prices from ₹61.38 lakh. Pricing is from the client-provided list dated 15 June 2026; confirm current prices, charges and availability before booking.",
+    projectFacts: [
+      { label: "Project", value: "Lotus Court, BBD Green City" },
+      { label: "Configurations", value: "2 and 3 BHK apartments" },
+      { label: "Saleable areas", value: "990 sq. ft. and 1,200 sq. ft., as listed" },
+      { label: "Price list date", value: "15 June 2026" },
+      { label: "Location", value: "New Gomti Nagar, Lucknow" }
+    ],
+    documents: [
+      {
+        label: "Price list and payment plan",
+        title: "BBD Green City · Lotus Court",
+        url: "assets/documents/BBD_Green_City_Lotus_Court_Price_List_Payment_Plan.pdf"
+      }
+    ],
+    documentNote: "*Basic sale price shown in the supplied June 2026 list. Additional charges may apply; verify the latest terms with the developer."
+  },
+  {
+    id: 18, name: "The Lincoln at Grand Omaxe", type: "Apartment",
+    status: "Price plan supplied", featured: true,
+    price: "Details on request", lakh: null,
+    short: "Grand Omaxe, Lucknow", address: "Grand Omaxe, Lucknow",
+    beds: null, baths: null, sqft: null,
+    images: ["assets/images/new-projects/lincoln-grand-omaxe.jpg"],
+    imageAlts: ["Poolside artist's impression from The Lincoln draft brochure"],
+    galleryNote: "Illustrative images from a draft brochure; the completed project may differ.",
+    description: "The Lincoln at Grand Omaxe is described in the client-shared material as a residential project in Lucknow. The supplied Tower A price list includes 2 BHK + store and 3 BHK + store layouts; its maximum sale prices are ₹1.57 crore and ₹1.92 crore respectively, before applicable GST. Confirm current prices, charges and availability.",
+    projectFacts: [
+      { label: "Project", value: "The Lincoln at Grand Omaxe" },
+      { label: "RERA number shown in price list", value: "UPRERAPRJ624607/05/2025" },
+      { label: "2 BHK + store", value: "1,905 sq. ft. saleable area · maximum sale price ₹1.57 crore" },
+      { label: "3 BHK + store", value: "2,330 sq. ft. saleable area · maximum sale price ₹1.92 crore" },
+      { label: "Taxes and availability", value: "GST extra; confirm current charges and availability" }
+    ],
+    documents: [
+      {
+        label: "Project brochure",
+        title: "The Lincoln at Grand Omaxe",
+        url: "assets/documents/Lincoln_Grand_Omaxe_Draft_Brochure.pdf"
+      },
+      {
+        label: "Price list and payment plan",
+        title: "The Lincoln · Tower A",
+        url: "assets/documents/Lincoln_Price_List_Payment_Plan.pdf"
+      }
+    ],
+    documentNote: "The brochure is marked as a draft and the supplied price list may change. GST and other applicable charges may be extra."
   },
   {
     id: 16, name: "ELARA", type: "Apartment",
@@ -112,14 +392,15 @@ var PROPERTIES = [
       {
         label: "Project brochure",
         title: "Akasa Elite brochure",
-        url: "https://prorealtytalk.com/media/properties/brochures/Akasa_Elite_Brochure_14x10_jz9525P.pdf"
+        url: "assets/documents/Akasa_Elite_Brochure.pdf"
       },
       {
         label: "Price list",
         title: "Revised price list · ₹4,500 / sq.ft",
-        url: "https://prorealtytalk.com/media/properties/payment_details/Price_List_AKASA_Revised_4500sqft_FdCBpwl.pdf"
+        url: "assets/documents/Akasa_Elite_Revised_Price_List.pdf"
       }
-    ]
+    ],
+    documentNote: "Price shown is from the client-supplied revised list. Confirm current prices, charges and plot availability before booking."
   },
   {
     id: 9, name: "Sahu Pearl", type: "Flat",
